@@ -1,0 +1,10 @@
+fastapi
+uvicorn                  # no [standard] — avoids watchfiles, uvloop, httptools
+sqlmodel
+sqlalchemy
+pydantic[email]                 # pip will pick latest with a pre-built wheel
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+bcrypt==3.2.2
+pytest
